@@ -2,6 +2,8 @@
 
 An MCP server that lets an AI assistant read an Excel invoice workbook and record payments in it. All customers in the sample are invented.
 
+Need one for your own Excel file or software? [Scope, fixed prices and how to ask](#get-one-for-your-own-system).
+
 | Tool | What it does |
 |---|---|
 | `list_invoices` | Every invoice with its amount, total paid and balance |
