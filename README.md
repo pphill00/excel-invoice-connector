@@ -10,7 +10,10 @@ An MCP server that lets an AI assistant read an Excel invoice workbook and recor
 
 A payment is refused, and the assistant is told why, if it is more than the balance, repeats a reference, names an unknown invoice, or uses a balance that is out of date. Before each save the previous file is kept as `<name>.bak.xlsx`.
 
-## Run it
+## Install the bundle
+The [v1.0.0 release](https://github.com/pphill00/excel-invoice-connector/releases/tag/v1.0.0) has `excel-invoice-connector.mcpb` for assistants that open MCP bundles, and `sample.xlsx` to try it with. Choose the workbook when the assistant asks for it. The first start downloads the Python packages.
+
+## Run it from source
 Python 3.12 or later:
 
     python -m venv .venv
@@ -29,6 +32,7 @@ On macOS or Linux use `.venv/bin/python`. Then add this to your assistant's MCP 
 - Automated tests of the workbook rules, and of the server through an MCP client.
 - A workbook saved by the connector opened in desktop Excel, and its formulas calculated.
 - One run with Claude Haiku 5.5 in Claude Code: it listed the overdue invoices, saved one payment, and reported why a second one was refused.
+- The bundle, unpacked and started with `uv` as its manifest says. It was not tried inside a desktop assistant.
 - Tested on Windows with Python 3.12 only.
 
 ## Limits
@@ -51,3 +55,5 @@ You receive the source code, automated tests for every action, and a plain-langu
 [Open an inquiry](https://github.com/pphill00/excel-invoice-connector/issues/new?title=Connector+inquiry%3A+&body=This+issue+is+public.+Please+post+no+customer+data%2C+passwords%2C+keys+or+private+file+names.%0A%0A1.+Which+system+or+file+type+should+the+assistant+use%3F+Link+its+API+documents+if+it+has+any.%0A2.+What+should+the+assistant+look+up%3F+What+may+it+change%3F%0A3.+Which+assistant+do+you+use%2C+and+on+which+operating+system%3F%0A). It costs nothing: I read the API documents and tell you in writing whether the actions you want are possible. We agree the scope and the payment platform in writing before any work or payment. Inquiries are public, so post no customer data, passwords or keys.
 
 Not a fit: moving money, medical records, or software with no API.
+
+The code in this repository is under the MIT licence.

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pphill00/excel-invoice-connector",
+  "title": "Excel invoice connector (demo)",
+  "description": "Read an Excel invoice workbook, list overdue invoices and record payments.",
+  "repository": { "url": "https://github.com/pphill00/excel-invoice-connector", "source": "github" },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/pphill00/excel-invoice-connector/releases/download/v1.0.0/excel-invoice-connector.mcpb",
+      "fileSha256": "e2c5fc95b24bdc8e11cc92efb39fc29250c7f96e7345208acf6c9911481776f3",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

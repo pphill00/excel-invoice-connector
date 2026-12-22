@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.4",
+  "name": "excel-invoice-connector",
+  "display_name": "Excel invoice connector (demo)",
+  "version": "1.0.0",
+  "description": "Read an Excel invoice workbook, list overdue invoices and record payments.",
+  "author": { "name": "pphill00", "url": "https://github.com/pphill00" },
+  "repository": { "type": "git", "url": "https://github.com/pphill00/excel-invoice-connector" },
+  "license": "MIT",
+  "server": {
+    "type": "uv",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": ["run", "--directory", "${__dirname}", "server.py", "${user_config.workbook}"]
+    }
+  },
+  "tools": [
+    { "name": "list_invoices", "description": "Every invoice with its amount, total paid and balance" },
+    { "name": "list_overdue", "description": "Invoices due before a date that still have a balance" },
+    { "name": "record_payment", "description": "Adds one payment row. Changes the file" }
+  ],
+  "user_config": {
+    "workbook": {
+      "type": "file",
+      "title": "Invoice workbook",
+      "description": "An .xlsx file with Invoices and Payments sheets, such as sample.xlsx from the release page",
+      "required": true
+    }
+  }
+}

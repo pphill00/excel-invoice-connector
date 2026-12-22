@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.github/
+.gitignore
+*.xlsx
+*.mcpb
+test_*.py
+make_sample.py
+requirements.txt
+server.json
