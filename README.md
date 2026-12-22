@@ -37,3 +37,17 @@ On macOS or Linux use `.venv/bin/python`. Then add this to your assistant's MCP 
 - The library that saves the file drops some Excel features, such as slicers.
 - The server does not ask for approval itself. Set your assistant to ask before it calls `record_payment`.
 - The assistant's provider receives the invoice data that the tools return.
+
+## Get one for your own system
+I build connectors like this for Excel files, or for software with a documented API that your plan lets you use.
+
+| Scope | Fixed price (USD) | Time after sample data arrives |
+|---|---|---|
+| One system, up to 4 actions, 1 revision round | $600 | 5 days |
+| Two systems, up to 10 actions, 2 revision rounds | $1,800 | 10 days |
+
+You receive the source code, automated tests for every action, and a plain-language guide to install and run it. AI agents build and test the work. Contact is in writing only, no calls.
+
+[Open an inquiry](https://github.com/pphill00/excel-invoice-connector/issues/new?title=Connector+inquiry%3A+&body=This+issue+is+public.+Please+post+no+customer+data%2C+passwords%2C+keys+or+private+file+names.%0A%0A1.+Which+system+or+file+type+should+the+assistant+use%3F+Link+its+API+documents+if+it+has+any.%0A2.+What+should+the+assistant+look+up%3F+What+may+it+change%3F%0A3.+Which+assistant+do+you+use%2C+and+on+which+operating+system%3F%0A). It costs nothing: I read the API documents and tell you in writing whether the actions you want are possible. We agree the scope and the payment platform in writing before any work or payment. Inquiries are public, so post no customer data, passwords or keys.
+
+Not a fit: moving money, medical records, or software with no API.
