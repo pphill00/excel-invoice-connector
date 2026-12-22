@@ -4,6 +4,8 @@ An MCP server that lets an AI assistant read an Excel invoice workbook and recor
 
 Need one for your own Excel file or software? [Scope, fixed prices and how to ask](#get-one-for-your-own-system).
 
+![Recorded demo run. Two invoices are overdue, INV-102 and INV-103. A payment of 445.50 for INV-102 is saved. A second payment of 50.00 is refused because the balance is 0.00. Afterwards only INV-103 is overdue.](demo.png)
+
 | Tool | What it does |
 |---|---|
 | `list_invoices` | Every invoice with its amount, total paid and balance |
