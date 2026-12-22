@@ -37,7 +37,7 @@ On macOS or Linux use `.venv/bin/python`. Then add this to your assistant's MCP 
 - A workbook saved by the connector opened in desktop Excel, and its formulas calculated.
 - One run with Claude Haiku 5.5 in Claude Code: it listed the overdue invoices, saved one payment, and reported why a second one was refused.
 - The bundle, unpacked and started with `uv` as its manifest says. It was not tried inside a desktop assistant.
-- Tested on Windows with Python 3.12 only.
+- Automated tests pass on Windows and Linux with Python 3.12 ([test runs](https://github.com/pphill00/excel-invoice-connector/actions/workflows/test.yml)). Not tested on macOS.
 
 ## Limits
 - The workbook needs sheets named `Invoices` and `Payments` with the columns in `make_sample.py`.
